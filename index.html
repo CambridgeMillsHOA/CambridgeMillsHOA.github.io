@@ -50,7 +50,9 @@ header.top.solid{background:color-mix(in srgb,var(--navy) 88%,transparent);backd
 .btn.primary{background:#fff;color:var(--navy)!important;box-shadow:0 10px 30px rgba(0,0,0,.2)}
 .btn.ghost{color:#fff!important;border:1.5px solid rgba(255,255,255,.55);background:rgba(255,255,255,.08);backdrop-filter:blur(8px)}
 .btn svg{width:18px;height:18px}
-@media(max-width:900px){}
+.hero .wrap{position:relative}
+.jetzone{position:absolute;pointer-events:none;overflow:visible;font-size:clamp(42px,7.4vw,92px);left:calc(max(5vw,18px) + 6em);width:calc(100% - 2*max(5vw,18px) - 6em);top:76px;height:calc(95px + .98em)}
+@media(max-width:600px){.jetzone{top:150px;height:calc(21px + .98em)}}
 
 /* floating quick links */
 .quick{position:relative;z-index:2;margin-top:clamp(-120px,-11vw,-80px)}
@@ -215,8 +217,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
 <circle cx="980" cy="575" r="230" fill="url(#sun)"/>
 <circle cx="980" cy="575" r="62" fill="#fff4dc"/>
 <g fill="#fff" opacity=".28"><ellipse cx="300" cy="250" rx="220" ry="22"/><ellipse cx="420" cy="232" rx="120" ry="18"/><ellipse cx="1260" cy="190" rx="260" ry="20"/><ellipse cx="1120" cy="176" rx="110" ry="16"/><ellipse cx="760" cy="330" rx="180" ry="12"/></g>
-<g transform="translate(-520 150)"><g class="gull" stroke="#0b2e4a" stroke-width="3.2" fill="none" stroke-linecap="round" opacity=".55"><path d="M860 330q14-12 26 0q12-12 26 0"/><path d="M930 300q10-9 20 0q10-9 20 0"/><path d="M806 372q9-8 18 0q9-8 18 0"/></g></g>
-<g transform="translate(1050 255) rotate(-17) scale(1.2)"><g class="jets"><use href="#trail" x="-90"/><use href="#trail" x="-45" y="-28"/><use href="#trail" x="-45" y="28"/><use href="#trail"/><use href="#jet" x="-90"/><use href="#jet" x="-45" y="-28"/><use href="#jet" x="-45" y="28"/><use href="#jet"/></g></g>
+<g transform="translate(300 140)"><g class="gull" stroke="#0b2e4a" stroke-width="3.2" fill="none" stroke-linecap="round" opacity=".55"><path d="M860 330q14-12 26 0q12-12 26 0"/><path d="M930 300q10-9 20 0q10-9 20 0"/><path d="M806 372q9-8 18 0q9-8 18 0"/></g></g>
 <g transform="translate(0 600)"><g class="w1"><use href="#wv1" fill="url(#sea1)"/><use href="#wv1" x="2400" fill="url(#sea1)"/></g></g>
 <rect x="720" y="604" width="520" height="8" fill="url(#shine)" opacity=".9"/><rect x="800" y="628" width="360" height="5" fill="url(#shine)" opacity=".7"/>
 <g transform="translate(-200 650)"><g class="w2"><use href="#wv2" fill="url(#sea2)"/><use href="#wv2" x="2400" fill="url(#sea2)"/></g></g>
@@ -232,6 +233,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
 </svg>
 </div>
 <div class="wrap rise">
+<svg class="jetzone" viewBox="0 0 460 230" preserveAspectRatio="xMaxYMid meet" aria-hidden="true" focusable="false"><defs><g id="trail2"><path d="M-30 -2.5L-270 -10C-275 -5-275 5-270 10L-30 2.5Z" fill="url(#smoke)"/></g></defs><g transform="translate(418 84) rotate(-17) scale(1.25)"><g class="jets"><use href="#trail2" x="-90"/><use href="#trail2" x="-45" y="-28"/><use href="#trail2" x="-45" y="28"/><use href="#trail2"/><use href="#jet" x="-90"/><use href="#jet" x="-45" y="-28"/><use href="#jet" x="-45" y="28"/><use href="#jet"/></g></g></svg>
 <span class="eyebrow"><b></b>Pensacola, Florida · 52 homes</span>
 <h1><span>Welcome to Cambridge Mills</span></h1>
 <p class="sub">News, community standards, assessments and governing documents for owners and residents, from your volunteer Board of Directors.</p>
