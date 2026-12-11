@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cambridge Mills Homeowners Association | Pensacola, FL</title>
+<meta name="description" content="Official website of the Cambridge Mills Homeowners Association in Pensacola, Florida: news, community standards, architectural review, assessments, governing documents and board contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f7f9fb,#08131d);--bg2:light-dark(#ffffff,#0e1d2a);--ink:light-dark(#0d2233,#e7eff6);--soft:light-dark(#4f6475,#9db2c4);
+--navy:#0b2e4a;--ocean:light-dark(#145c8c,#3d97cc);--teal:light-dark(#138a85,#46c4ba);--sand:light-dark(#f3e6d0,#2a2419);--sandD:#e2c99d;
+--line:light-dark(#e3e9ef,#1d3244);--chip:light-dark(#e6f4f3,#123a3a);--shadow:0 1px 2px rgba(10,40,70,.06),0 8px 28px rgba(10,40,70,.08)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--ocean);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #f2b45c;outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,sans-serif;letter-spacing:-.02em;text-wrap:balance}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
+.note{position:relative;z-index:6;background:#06192a;color:#cfe2ef;text-align:center;font-size:13px;padding:6px 12px}
+
+/* top bar */
+header.top{position:sticky;top:0;z-index:5;transition:background .3s,box-shadow .3s}
+header.top.solid{background:color-mix(in srgb,var(--navy) 88%,transparent);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 6px 24px rgba(0,0,0,.18)}
+.nav{display:flex;align-items:center;gap:12px;max-width:1180px;margin:0 auto;padding:12px max(5vw,18px)}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:800 18px/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.01em;margin-right:auto}
+.brand i{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#46c4ba,#1b6fa6);display:grid;place-items:center;font-style:normal;font-size:15px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
+.links{display:flex;gap:2px}
+.links a{color:rgba(255,255,255,.88);text-decoration:none;font:600 14.5px/1 Inter,sans-serif;padding:0 12px;min-height:44px;display:flex;align-items:center;border-radius:999px}
+.links a:hover{color:#fff;background:rgba(255,255,255,.12)}.links a[aria-current=page]{color:#fff;background:rgba(255,255,255,.18)}
+.menu{display:none;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:12px;min-height:44px;min-width:44px;padding:0 14px;font:600 15px Inter,sans-serif;cursor:pointer}
+@media(max-width:940px){.menu{display:block}.links{display:none;position:absolute;left:12px;right:12px;top:100%;flex-direction:column;background:var(--navy);border-radius:18px;padding:8px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+ .links.open{display:flex}.links a{min-height:48px;font-size:16px;border-radius:12px;padding:0 16px}}
+
+/* hero */
+.hero{position:relative;margin-top:-68px;min-height:min(92svh,860px);display:flex;align-items:center;color:#fff;overflow:hidden;isolation:isolate;background:#0b3556}
+.scene{position:absolute;inset:0;z-index:-1}.scene svg{width:100%;height:100%;display:block}
+.hero .wrap{width:100%;padding-top:120px;padding-bottom:clamp(150px,22vw,240px)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font:600 13px/1 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(8px)}
+.eyebrow b{width:7px;height:7px;border-radius:50%;background:#7fe3d6;box-shadow:0 0 0 4px rgba(127,227,214,.25)}
+.hero h1{font-weight:800;font-size:clamp(42px,7.4vw,92px);line-height:.98;margin:18px 0 18px;max-width:12ch;text-shadow:0 2px 30px rgba(4,30,50,.25)}
+.hero h1 span{background:linear-gradient(90deg,#fff 10%,#bff3ea 60%,#ffe2b8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.sub{font-size:clamp(17px,1.6vw,20px);max-width:46ch;margin:0 0 30px;color:rgba(255,255,255,.9)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;font:700 15.5px/1 "Plus Jakarta Sans",sans-serif;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:#fff;color:var(--navy)!important;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.btn.ghost{color:#fff!important;border:1.5px solid rgba(255,255,255,.55);background:rgba(255,255,255,.08);backdrop-filter:blur(8px)}
+.btn svg{width:18px;height:18px}
+.glance{position:absolute;right:max(5vw,18px);bottom:clamp(170px,23vw,260px);display:grid;gap:4px;padding:18px 22px;border-radius:20px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);min-width:230px}
+.glance small{font:600 12px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;opacity:.85}
+.glance strong{font:800 34px/1.05 "Plus Jakarta Sans",sans-serif}.glance span{font-size:14px;opacity:.9}
+@media(max-width:900px){.glance{display:none}}
+
+/* floating quick links */
+.quick{position:relative;z-index:2;margin-top:clamp(-120px,-11vw,-80px)}
+.qgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.qgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.qgrid{grid-template-columns:minmax(0,1fr);gap:12px}}
+.q{display:flex;flex-direction:column;gap:6px;background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:22px;text-decoration:none;color:var(--ink)!important;box-shadow:var(--shadow);transition:transform .18s,box-shadow .18s,border-color .18s}
+.q:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--teal) 50%,var(--line))}
+.q .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--chip);color:var(--teal);margin-bottom:6px}
+.q .ic svg{width:24px;height:24px}
+.q h3{margin:0;font-size:18px}.q p{margin:0;color:var(--soft);font-size:14.5px;line-height:1.5}
+.q .go{margin-top:auto;padding-top:8px;font:600 14px Inter,sans-serif;color:var(--teal)}
+@media(max-width:480px){.q{flex-direction:row;align-items:center;gap:14px;padding:16px 18px}.q .ic{margin:0;flex:none}.q p,.q .go{display:none}}
+
+/* sections */
+.sec{padding:clamp(56px,8vw,104px) 0;scroll-margin-top:60px}
+.sec.tint{background:var(--bg2);border-block:1px solid var(--line)}
+.head{max-width:720px;margin:0 0 34px}
+.kicker{font:700 13px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin:0 0 12px}
+.head h2{font-size:clamp(30px,4vw,46px);line-height:1.05;margin:0 0 12px;font-weight:800}
+.head p{margin:0;color:var(--soft);font-size:18px}
+
+/* news */
+.ngrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:18px}
+.ncard{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px}
+.sec.tint .ncard{background:var(--bg)}
+.tag{align-self:flex-start;font:600 12.5px/1 Inter,sans-serif;padding:7px 11px;border-radius:999px;background:var(--chip);color:var(--teal)}
+.tag.warm{background:var(--sand);color:light-dark(#8a5a12,#e9c27e)}
+.ncard h3{margin:4px 0 0;font-size:20px}.ncard p{margin:0;color:var(--soft);font-size:15.5px}
+.ncard.feature{grid-column:1/-1;background:linear-gradient(135deg,#0f4c78,#138a85);color:#fff;border:0}
+.ncard.feature p{color:rgba(255,255,255,.9)}.ncard.feature .tag{background:rgba(255,255,255,.18);color:#fff}
+@media(min-width:900px){.ncard.feature{grid-column:span 2}}
+
+/* accordion */
+.acc{display:grid;gap:12px;max-width:860px}
+details{background:var(--bg2);border:1px solid var(--line);border-radius:18px;transition:border-color .2s}
+.sec.tint details{background:var(--bg)}
+details[open]{border-color:color-mix(in srgb,var(--teal) 45%,var(--line));box-shadow:var(--shadow)}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;padding:18px 20px;min-height:60px;font:700 17px/1.3 "Plus Jakarta Sans",sans-serif}
+summary::-webkit-details-marker{display:none}
+summary .ic{width:38px;height:38px;border-radius:12px;flex:none;display:grid;place-items:center;background:var(--chip);color:var(--teal)}
+summary .ic svg{width:20px;height:20px}
+summary::after{content:"";margin-left:auto;width:10px;height:10px;border-right:2px solid var(--soft);border-bottom:2px solid var(--soft);transform:rotate(45deg) translate(-3px,-3px);transition:transform .2s;flex:none}
+details[open] summary::after{transform:rotate(225deg)}
+details .body{padding:0 20px 20px 72px;color:var(--soft)}
+details .body p{margin:0}
+@media(max-width:560px){details .body{padding:0 18px 18px}}
+.call{display:grid;gap:8px;margin-top:12px}
+.call a{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 14px;border-radius:12px;background:var(--bg);border:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.sec.tint .call a{background:var(--bg2)}
+.call b{font:700 16px "Plus Jakarta Sans",sans-serif;color:var(--ocean);white-space:nowrap}
+.call span{font-size:14.5px;color:var(--soft);flex:1 1 220px}
+
+/* architectural review */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+.panel h3{margin:0 0 12px;font-size:19px}
+.checks{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.checks li{display:flex;gap:12px;align-items:flex-start;color:var(--soft)}
+.checks li::before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--chip) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23138a85' stroke-width='3'%3E%3Cpath d='M6 12l4 4 8-8'/%3E%3C/svg%3E") center/14px no-repeat}
+.std{margin-top:18px;padding:16px 18px;border-radius:16px;background:var(--sand);color:light-dark(#5b4520,#ecd8b4);font-size:15px}
+.std b{color:light-dark(#3d2c10,#fff)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:s}
+.steps li{position:relative;padding:20px 20px 20px 74px;background:var(--bg2);border:1px solid var(--line);border-radius:20px;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;left:20px;top:20px;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#1b6fa6,#138a85);color:#fff;font:800 17px "Plus Jakarta Sans",sans-serif}
+.steps h3{margin:0 0 4px;font-size:17px}.steps p{margin:0;color:var(--soft);font-size:15px}
+.steps ul{margin:8px 0 0;padding-left:18px;color:var(--soft);font-size:15px}
+
+/* assessments */
+.price{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:22px}
+@media(max-width:760px){.price{grid-template-columns:minmax(0,1fr)}}
+.pc{border-radius:22px;padding:24px;background:var(--bg);border:1px solid var(--line)}
+.pc.hl{background:linear-gradient(140deg,#0b2e4a,#145c8c);color:#fff;border:0;box-shadow:0 18px 40px rgba(11,46,74,.28)}
+.pc small{font:600 12.5px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}.pc.hl small{color:#bfe0f2}
+.pc strong{display:block;font:800 clamp(38px,4.6vw,52px)/1.05 "Plus Jakarta Sans",sans-serif;margin:8px 0 4px;letter-spacing:-.03em}
+.pc span{color:var(--soft);font-size:15px}.pc.hl span{color:#d9ecf7}
+.pay{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:22px}
+@media(max-width:760px){.pay{grid-template-columns:minmax(0,1fr)}}
+.pm{display:flex;gap:16px;align-items:flex-start;padding:22px;border-radius:22px;background:var(--bg);border:1px solid var(--line)}
+.pm .ic{width:46px;height:46px;border-radius:14px;flex:none;display:grid;place-items:center;background:var(--chip);color:var(--teal)}
+.pm .ic svg{width:24px;height:24px}.pm h3{margin:0 0 4px;font-size:18px}.pm p{margin:0;color:var(--soft);font-size:15px}
+.fine{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;border-top:1px solid var(--line);padding-top:22px}
+@media(max-width:860px){.fine{grid-template-columns:minmax(0,1fr)}}
+.fine h3{margin:0 0 6px;font-size:16.5px}.fine p{margin:0;color:var(--soft);font-size:15px}
+
+/* documents */
+.docs{display:grid;gap:10px;max-width:860px}
+.doc{display:flex;align-items:center;gap:16px;padding:16px 18px;border-radius:18px;background:var(--bg2);border:1px solid var(--line);text-decoration:none;color:var(--ink)!important;transition:border-color .15s,transform .15s}
+.doc:hover{border-color:color-mix(in srgb,var(--ocean) 50%,var(--line));transform:translateX(3px)}
+.doc .ic{width:44px;height:44px;border-radius:12px;flex:none;display:grid;place-items:center;background:light-dark(#fdecec,#3a1c1c);color:light-dark(#c2412d,#f08a78);font:800 11px Inter,sans-serif;letter-spacing:.05em}
+.doc b{display:block;font:700 16px/1.3 "Plus Jakarta Sans",sans-serif}.doc span{font-size:14px;color:var(--soft)}
+.doc::after{content:"";margin-left:auto;flex:none;width:9px;height:9px;border-top:2px solid var(--soft);border-right:2px solid var(--soft);transform:rotate(45deg)}
+.priv{max-width:860px;margin:16px 0 0;color:var(--soft);font-size:14.5px}
+
+/* board */
+.people{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:14px;margin-bottom:26px}
+.person{display:flex;align-items:center;gap:14px;padding:16px;border-radius:20px;background:var(--bg);border:1px solid var(--line)}
+.av{width:48px;height:48px;border-radius:50%;flex:none;display:grid;place-items:center;color:#fff;font:800 16px "Plus Jakarta Sans",sans-serif;background:linear-gradient(135deg,#1b6fa6,#46c4ba)}
+.person b{display:block;font:700 16px/1.25 "Plus Jakarta Sans",sans-serif}.person span{font-size:14px;color:var(--soft)}
+.info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:860px){.info{grid-template-columns:minmax(0,1fr)}}
+.info div{padding:22px;border-radius:20px;background:var(--bg);border:1px solid var(--line)}
+.info h3{margin:0 0 6px;font-size:17px}.info p{margin:0;color:var(--soft);font-size:15px}
+
+/* sign-up */
+.cta{position:relative;overflow:hidden;border-radius:28px;padding:clamp(30px,5vw,56px);color:#fff;background:radial-gradient(120% 140% at 0% 0%,#1b7fb3 0%,#0b2e4a 55%,#0a2238 100%)}
+.cta::before{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(70,196,186,.55),transparent 65%)}
+.cta>*{position:relative}
+.cta h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;line-height:1.08;margin:0 0 12px;max-width:20ch}
+.cta p{max-width:60ch;margin:0 0 24px;color:rgba(255,255,255,.88)}
+
+footer{background:#06192a;color:#9fb6c8;font-size:14.5px;padding:44px 0}
+footer .f{display:flex;flex-wrap:wrap;gap:18px 40px;justify-content:space-between;align-items:flex-start}
+footer b{color:#fff;font:800 17px "Plus Jakarta Sans",sans-serif}footer a{color:#fff!important}
+
+/* motion */
+@media(prefers-reduced-motion:no-preference){
+.w1{animation:drift 70s linear infinite}.w2{animation:drift 95s linear infinite reverse}.w3{animation:drift 120s linear infinite}.w4{animation:drift 150s linear infinite reverse}
+@keyframes drift{to{transform:translateX(-2400px)}}
+.oat{animation:sway 6s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:bottom center}.oat:nth-child(2n){animation-duration:7.5s}
+@keyframes sway{from{transform:rotate(-3deg)}to{transform:rotate(4deg)}}
+.jets{animation:soar 14s ease-in-out infinite alternate}@keyframes soar{to{transform:translate(26px,-8px)}}
+.gull{animation:fly 9s ease-in-out infinite alternate}@keyframes fly{to{transform:translate(30px,-12px)}}
+.js .rise{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.js .rise.in{opacity:1;transform:none}}
+a[href^="mailto:"]{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<header class="top" id="top"><nav class="nav" aria-label="Main">
+<a class="brand" href="#home"><i aria-hidden="true">CM</i>Cambridge Mills</a>
+<button class="menu" id="menuBtn" aria-expanded="false" aria-controls="links">Menu</button>
+<div class="links" id="links">
+<a href="#news">News</a><a href="#guide">Standards</a><a href="#requests">Architectural review</a><a href="#dues">Assessments</a><a href="#documents">Documents</a><a href="#board">Board</a>
+</div></nav></header>
+
+<main>
+<section class="hero" id="home">
+<div class="scene" aria-hidden="true">
+<svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b2e4a"/><stop offset=".45" stop-color="#1b6fa6"/><stop offset=".72" stop-color="#6fb9d6"/><stop offset=".86" stop-color="#f6d7ad"/><stop offset="1" stop-color="#ffc98e"/></linearGradient>
+<radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6e3"/><stop offset=".35" stop-color="#ffe0ad" stop-opacity=".95"/><stop offset="1" stop-color="#ffcf8f" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow" cx=".61" cy=".68" r=".55"><stop offset="0" stop-color="#ffe6bf" stop-opacity=".55"/><stop offset="1" stop-color="#ffe6bf" stop-opacity="0"/></radialGradient>
+<linearGradient id="sea1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fb7cf"/><stop offset="1" stop-color="#2d8db3"/></linearGradient>
+<linearGradient id="sea2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c8fb0"/><stop offset="1" stop-color="#1b6f98"/></linearGradient>
+<linearGradient id="sea3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f7f9e"/><stop offset="1" stop-color="#145c84"/></linearGradient>
+<linearGradient id="sea4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b8c8a"/><stop offset="1" stop-color="#0f4f6e"/></linearGradient>
+<linearGradient id="dune" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1dcb6"/><stop offset="1" stop-color="#d9bd8c"/></linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff2d6" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .05 0"/></filter>
+<path id="wv1" d="M0 0c100-18 200-18 300 0s200 18 300 0 200-18 300 0 200 18 300 0 200-18 300 0 200 18 300 0 200-18 300 0 200 18 300 0V400H0z"/>
+<path id="wv2" d="M0 0c133-26 267-26 400 0s267 26 400 0 267-26 400 0 267 26 400 0 267-26 400 0 267 26 400 0V400H0z"/>
+<g id="oat"><path d="M0 0c2-40 6-80 14-120" stroke="#b08a52" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse cx="15" cy="-128" rx="5" ry="16" fill="#c9a266" transform="rotate(12 15 -128)"/><ellipse cx="10" cy="-104" rx="4" ry="12" fill="#c9a266" transform="rotate(-18 10 -104)"/></g>
+<g id="blade"><path d="M0 0c-8-30-22-56-40-76M0 0c4-34 2-62-6-90M0 0c10-28 26-50 46-64" stroke="#7f9a5c" stroke-width="3.4" fill="none" stroke-linecap="round"/></g>
+<linearGradient id="smoke" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".55" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<g id="trail"><path d="M-30 -2.5L-620 -16C-626 -8-626 8-620 16L-30 2.5Z" fill="url(#smoke)"/></g>
+<g id="jet"><path d="M8 -3L-11 -25L-19 -25L-13 -3ZM8 3L-11 25L-19 25L-13 3ZM-22 -3L-31 -13L-35 -13L-31 -3ZM-22 3L-31 13L-35 13L-31 3Z" fill="#12306b"/><path d="M-11 -25L-19 -25L-18.3 -22.5L-10 -22.5ZM-11 25L-19 25L-18.3 22.5L-10 22.5Z" fill="#f4c542"/><path d="M33 0L19 -3.4L-26 -4.4L-33 -2.2L-33 2.2L-26 4.4L19 3.4Z" fill="#0f2a5f"/><path d="M30 0H-30" stroke="#f4c542" stroke-width="1.4"/><ellipse cx="14" cy="0" rx="6.5" ry="1.9" fill="#bfe6f5"/></g>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<rect width="1600" height="900" fill="url(#glow)"/>
+<circle cx="980" cy="575" r="230" fill="url(#sun)"/>
+<circle cx="980" cy="575" r="62" fill="#fff4dc"/>
+<g fill="#fff" opacity=".28"><ellipse cx="300" cy="250" rx="220" ry="22"/><ellipse cx="420" cy="232" rx="120" ry="18"/><ellipse cx="1260" cy="190" rx="260" ry="20"/><ellipse cx="1120" cy="176" rx="110" ry="16"/><ellipse cx="760" cy="330" rx="180" ry="12"/></g>
+<g transform="translate(-520 150)"><g class="gull" stroke="#0b2e4a" stroke-width="3.2" fill="none" stroke-linecap="round" opacity=".55"><path d="M860 330q14-12 26 0q12-12 26 0"/><path d="M930 300q10-9 20 0q10-9 20 0"/><path d="M806 372q9-8 18 0q9-8 18 0"/></g></g>
+<g transform="translate(1050 255) rotate(-17) scale(1.2)"><g class="jets"><use href="#trail" x="-90"/><use href="#trail" x="-45" y="-28"/><use href="#trail" x="-45" y="28"/><use href="#trail"/><use href="#jet" x="-90"/><use href="#jet" x="-45" y="-28"/><use href="#jet" x="-45" y="28"/><use href="#jet"/></g></g>
+<g transform="translate(0 600)"><g class="w1"><use href="#wv1" fill="url(#sea1)"/><use href="#wv1" x="2400" fill="url(#sea1)"/></g></g>
+<rect x="720" y="604" width="520" height="8" fill="url(#shine)" opacity=".9"/><rect x="800" y="628" width="360" height="5" fill="url(#shine)" opacity=".7"/>
+<g transform="translate(-200 650)"><g class="w2"><use href="#wv2" fill="url(#sea2)"/><use href="#wv2" x="2400" fill="url(#sea2)"/></g></g>
+<rect x="830" y="664" width="300" height="5" fill="url(#shine)" opacity=".55"/>
+<g transform="translate(-100 705)"><g class="w3"><use href="#wv1" fill="url(#sea3)"/><use href="#wv1" x="2400" fill="url(#sea3)"/></g></g>
+<g transform="translate(-300 770)"><g class="w4"><use href="#wv2" fill="url(#sea4)"/><use href="#wv2" x="2400" fill="url(#sea4)"/></g></g>
+<path d="M-20 900V780c120-60 260-86 400-70s210 46 300 58 160 2 210-8V900z" fill="url(#dune)"/>
+<path d="M-20 900V830c140-40 300-46 470-20s200 30 240 26V900z" fill="#caa978" opacity=".55"/>
+<g><use class="oat" href="#oat" x="90" y="790"/><use class="oat" href="#oat" x="140" y="770" transform="scale(1)"/><use class="oat" href="#oat" x="205" y="752"/><use class="oat" href="#oat" x="268" y="742"/><use class="oat" href="#oat" x="330" y="740"/><use class="oat" href="#oat" x="402" y="744"/><use class="oat" href="#oat" x="470" y="754"/><use class="oat" href="#oat" x="560" y="766"/></g>
+<use href="#blade" x="120" y="800"/><use href="#blade" x="250" y="760"/><use href="#blade" x="380" y="752"/><use href="#blade" x="520" y="772"/>
+<rect width="1600" height="900" filter="url(#grain)"/>
+<rect width="1600" height="900" fill="#06192a" opacity=".12"/>
+</svg>
+</div>
+<div class="wrap rise">
+<span class="eyebrow"><b></b>Pensacola, Florida · 52 homes</span>
+<h1><span>Welcome to Cambridge Mills</span></h1>
+<p class="sub">News, community standards, assessments and governing documents for owners and residents, from your volunteer Board of Directors.</p>
+<div class="btns">
+<a class="btn primary" href="#dues">Pay 2027 assessment<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="btn ghost" href="https://forms.gle/JB3PtDEdxPryzxG87">Get notices by email</a></div>
+</div>
+<div class="glance" aria-label="2027 assessment at a glance"><small>2027 assessment</small><strong>$300</strong><span>per lot · invoices mailed late December</span></div>
+</section>
+
+<div class="quick"><div class="wrap"><div class="qgrid">
+<a class="q rise" href="#dues"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18M7 15h4"/></svg></span><h3>Assessments</h3><p>$300 per lot for 2027. Pay by Zelle or check.</p><span class="go">How to pay →</span></a>
+<a class="q rise" href="#requests"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13 7l4 4"/></svg></span><h3>Architectural review</h3><p>Board approval comes before any exterior change.</p><span class="go">Submit a request →</span></a>
+<a class="q rise" href="#guide"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-6h6v6"/></svg></span><h3>Community standards</h3><p>Trash day, parking, pets, rentals and safety.</p><span class="go">Read the guide →</span></a>
+<a class="q rise" href="#documents"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg></span><h3>Documents</h3><p>Covenants, bylaws, plat and minutes.</p><span class="go">View documents →</span></a>
+</div></div></div>
+
+<section class="sec" id="news"><div class="wrap">
+<div class="head rise"><p class="kicker">News</p><h2>What's happening in the neighborhood</h2><p>Announcements and updates from the Board of Directors.</p></div>
+<div class="ngrid" id="newsAll"></div>
+</div></section>
+
+<section class="sec tint" id="guide"><div class="wrap">
+<div class="head rise"><p class="kicker">Community standards</p><h2>Living in Cambridge Mills</h2><p>A summary of the provisions owners ask about most often. The recorded Declaration of Covenants governs in every case.</p></div>
+<div class="acc">
+<details class="rise" open><summary><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></span>Waste collection</summary><div class="body"><p>ECUA collects household waste, recycling and yard debris on Fridays, beginning as early as 6 AM. Containers may be placed at the curb Thursday evening and should be returned to a location out of view from the street by Friday evening. Holiday schedules are posted on the ECUA website.</p></div></details>
+<details class="rise"><summary><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22V12M12 12c0-5 3-8 8-8 0 5-3 8-8 8zM12 14c0-4-2-6-7-6 0 4 2 6 7 6z"/></svg></span>Lawn and landscape maintenance</summary><div class="body"><p>Lawns should be mowed and edged regularly, planting beds kept free of weeds, and trees and shrubs kept trimmed. Homes, driveways and mailboxes should be cleaned as needed to prevent mildew. Removing a tree with a trunk diameter of 8 inches or more, or a shrub 4 feet or taller, requires prior board approval.</p></div></details>
+<details class="rise"><summary><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14M6 17l1.5-6h9L18 17M7.5 11 9 7h6l1.5 4"/><circle cx="8" cy="18" r="1.5"/><circle cx="16" cy="18" r="1.5"/></svg></span>Vehicles and parking</summary><div class="body"><p>Boats, trailers, campers, recreational vehicles, motorcycles, commercial vehicles and trucks other than pickups must be kept in a garage or in a rear or side yard screened from street view. None of these may be parked on the street for more than 48 hours. Inoperable vehicles may not remain in view for more than 30 days.</p></div></details>
+<details class="rise"><summary><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7" cy="9" r="2"/><circle cx="17" cy="9" r="2"/><circle cx="10" cy="5" r="2"/><circle cx="14" cy="5" r="2"/><path d="M8 17c0-3 2-5 4-5s4 2 4 5-2 3-4 3-4 0-4-3z"/></svg></span>Pets</summary><div class="body"><p>Customary household pets are permitted. Pets may not roam freely, and animals may not be kept for breeding or commercial purposes. Escambia County's leash law applies throughout the community.</p></div></details>
+<details class="rise"><summary><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M15 8l2 2"/></svg></span>Leasing</summary><div class="body"><p>Under the 2023 amendment, homes may be leased for a minimum term of six months and no more than three times in a calendar year.</p></div></details>
+<details class="rise"><summary><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="10" rx="2"/><path d="M12 14v7M8 21h8"/></svg></span>Signs</summary><div class="body"><p>Customary for-sale and for-rent signs and political campaign signs are permitted. All other signs are prohibited.</p></div></details>
+<details class="rise"><summary><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>Safety and Neighborhood Watch</summary><div class="body"><p>Cambridge Mills participates in a registered Neighborhood Watch program. Please report suspicious activity to the appropriate agency.</p>
+<div class="call"><a href="tel:911"><span>Emergencies</span><b>911</b></a><a href="tel:+18504369630"><span>Escambia County Sheriff's Office, non-emergency line (weekdays 8 AM to 4:45 PM). Identify yourself as a member of the Cambridge Mills Neighborhood Watch.</span><b>850-436-9630</b></a><a href="tel:+18505950097"><span>Escambia County Animal Control</span><b>850-595-0097</b></a></div></div></details>
+</div>
+</div></section>
+
+<section class="sec" id="requests"><div class="wrap">
+<div class="head rise"><p class="kicker">Architectural review</p><h2>Planning an exterior change?</h2><p>The Declaration of Covenants requires written approval from the Board of Directors before any exterior addition or alteration to a home or lot. The review process preserves a consistent appearance throughout the community and protects property values.</p></div>
+<div class="split">
+<div class="panel rise"><h3>Projects that require approval</h3>
+<ul class="checks"><li>New or replacement fences (replacing individual pickets does not)</li><li>Driveway additions or alterations</li><li>Roof replacement, including shingle style and color</li><li>Removal or substantial trimming of trees 8 inches in diameter or larger, or shrubs 4 feet or taller</li><li>Sheds and workshops (rear yard only, screened from street view)</li><li>Satellite dishes</li></ul>
+<div class="std"><b>Fence standards.</b> Fences must be constructed of wood or brick, may not exceed 6 feet in height, and may not extend beyond the front building line of the home. Decorative front-yard fencing requires written board approval. Hedges under 4 feet in height are permitted.</div></div>
+<ol class="steps rise">
+<li><h3>Plan before you buy</h3><p>Owners are encouraged to submit plans before signing a contract or purchasing materials.</p></li>
+<li><h3>Email your request</h3><p>Send it to <a href="mailto:cambridgemillsboard@gmail.com">cambridgemillsboard@<wbr>gmail.com</a> with:</p><ul><li>Property address and a description of the work</li><li>A site plan or marked-up photo showing its location</li><li>Materials, colors and dimensions</li><li>Product photos, brochures or samples, if available</li><li>Contractor name and anticipated start date</li></ul></li>
+<li><h3>Receive a decision</h3><p>Under the covenants, the board has 30 days to respond to a complete request, and most requests are reviewed sooner.</p></li>
+<li><h3>Begin work after approval</h3><p>Work should not begin until written approval has been received.</p></li>
+</ol>
+</div>
+</div></section>
+
+<section class="sec tint" id="dues"><div class="wrap">
+<div class="head rise"><p class="kicker">Assessments</p><h2>2027 annual assessment</h2><p>The annual assessment funds maintenance of the entrance and common landscaping and the operating costs of the association.</p></div>
+<div class="price rise">
+<div class="pc hl"><small>Per lot</small><strong>$300</strong><span>2027 annual assessment</span></div>
+<div class="pc"><small>Per lot and a half</small><strong>$450</strong><span>2027 annual assessment</span></div>
+<div class="pc"><small>Invoices</small><strong>Late Dec</strong><span>mailed to each owner</span></div>
+</div>
+<div class="pay rise">
+<div class="pm"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span><div><h3>Zelle</h3><p>Send payment to cambridgemillsboard@<wbr>gmail.com and include your street address and the assessment year in the memo.</p></div></div>
+<div class="pm"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><div><h3>Check by mail</h3><p>Make payable to Cambridge Mills Homeowners Association, Inc. and mail to 8516 Sawmill Run, Pensacola, FL 32514.</p></div></div>
+</div>
+<div class="fine rise">
+<div><h3>Due date and late payments</h3><p>Payment is due by the date shown on the invoice. Under the covenants, assessments more than 30 days past due accrue interest at 12% per year. Delinquent accounts may be referred to the association's attorney for collection, and the resulting legal fees are added to the balance.</p></div>
+<div><h3>Payment arrangements</h3><p>Owners who are having difficulty paying are encouraged to contact the board to discuss options.</p></div>
+<div><h3>Closings and resales</h3><p>Title companies and closing agents may request association documents and account status at cambridgemillsboard@<wbr>gmail.com.</p></div>
+</div>
+</div></section>
+
+<section class="sec" id="documents"><div class="wrap">
+<div class="head rise"><p class="kicker">Governing documents</p><h2>Covenants, bylaws and records</h2><p>The documents that govern Cambridge Mills, as recorded in the Official Records of Escambia County.</p></div>
+<div class="docs rise">
+<a class="doc" href="https://drive.google.com/file/d/18-MP5pZCtgGtqJdW_Hyo-VSYfFRvavo5/view"><span class="ic">PDF</span><span><b>Declaration of Covenants</b><span>With the 2015 and 2023 amendments · OR Book 3539, Page 478</span></span></a>
+<a class="doc" href="https://drive.google.com/file/d/1c_AS7gpmEDfX6ZcHlhYDsp70BFI7Tqpl/view"><span class="ic">PDF</span><span><b>Bylaws</b><span>Cambridge Mills Homeowners Association, Inc.</span></span></a>
+<a class="doc" href="https://drive.google.com/file/d/13cItABTk71TYn0uEJktimAFFPqrqpWq7/view"><span class="ic">PDF</span><span><b>Articles of Incorporation</b><span>Filed with the State of Florida</span></span></a>
+<a class="doc" href="https://drive.google.com/file/d/138hRNSOygshgwhkrzKDCQadcrkECKj-5/view"><span class="ic">PDF</span><span><b>Leasing restrictions amendment</b><span>Recorded 2023</span></span></a>
+<a class="doc" href="https://drive.google.com/file/d/14fGwvwSfj0sID7jOd3DCUX-vsoh2iLdi/view"><span class="ic">PDF</span><span><b>Subdivision plat</b><span>Plat Book 15, Page 20</span></span></a>
+<a class="doc" href="https://drive.google.com/file/d/1d0WmvvBzmLznXIvcPxtbB2Fg6YuyNIwS/view"><span class="ic">PDF</span><span><b>Annual meeting minutes, December 8, 2026</b><span>Draft, pending board approval</span></span></a>
+</div>
+<p class="priv">To protect owner privacy, the website copies of the covenants and the Bylaws omit the 2015 owner voting roll. The complete documents are available from the Escambia County Official Records.</p>
+</div></section>
+
+<section class="sec tint" id="board"><div class="wrap">
+<div class="head rise"><p class="kicker">Board &amp; contact</p><h2>Your Board of Directors</h2><p>The association is governed by a volunteer Board of Directors elected by the owners. All owners are welcome to attend board meetings.</p></div>
+<div class="people rise">
+<div class="person"><span class="av">GK</span><span><b>Greg Kindl</b><span>President</span></span></div>
+<div class="person"><span class="av">RW</span><span><b>Ron Ward</b><span>Vice President</span></span></div>
+<div class="person"><span class="av">GH</span><span><b>George Holliman</b><span>Treasurer</span></span></div>
+<div class="person"><span class="av">JS</span><span><b>Jim Saski</b><span>Director</span></span></div>
+<div class="person"><span class="av">PK</span><span><b>Patricia Kindl</b><span>Director</span></span></div>
+</div>
+<div class="info rise">
+<div><h3>Contact the board</h3><p>Correspondence may be sent to <a href="mailto:cambridgemillsboard@gmail.com">cambridgemillsboard@<wbr>gmail.com</a> or by mail to Cambridge Mills Homeowners Association, 8516 Sawmill Run, Pensacola, FL 32514.</p></div>
+<div><h3>Meetings</h3><p>The annual meeting of owners is generally held in the fourth quarter. Meeting notices are posted at the community entrance and in the News section.</p></div>
+<div><h3>Volunteer opportunities</h3><p>Owners are encouraged to serve on the board, the fine committee or special projects such as landscaping and community events. Volunteer participation helps keep assessments low. Please contact the board to learn more.</p></div>
+</div>
+</div></section>
+
+<section class="sec" id="notices" style="padding-top:0;margin-top:clamp(56px,8vw,104px)"><div class="wrap">
+<div class="cta rise"><h2>Receive association notices by email</h2>
+<p>Association notices are currently delivered by mail. Owners may choose to receive assessment notices, meeting notices and newsletters by email instead. Florida law permits electronic delivery of official notices only to owners who consent in writing, so the registration form includes that consent. Your information will not be shared.</p>
+<a class="btn primary" href="https://forms.gle/JB3PtDEdxPryzxG87">Register for email notices<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap f">
+<div><b>Cambridge Mills</b><br>Homeowners Association, Inc. · Pensacola, Florida</div>
+<div><a href="mailto:cambridgemillsboard@gmail.com">cambridgemillsboard@<wbr>gmail.com</a><br>8516 Sawmill Run, Pensacola, FL 32514</div>
+</div></footer>
+
+<script>
+{
+document.documentElement.classList.add('js');
+const news=[
+["December 2026","Assessment","2027 assessment notices","Invoices for the 2027 annual assessment will be mailed in late December. The assessment remains $300 per lot. Payment may be made by Zelle or check; details are in the Assessments section.",1],
+["December 2026","Meeting","Annual meeting summary","Thank you to the owners who attended the annual meeting on December 8. A quorum was not reached, so no election was held, and the current directors and officers will continue to serve. Topics included storm-damaged fences, the streetlight replacement and entrance safety."],
+["Upcoming","Improvements","Streetlight replacement","FPL will replace all streetlights in Cambridge Mills with brighter fixtures, as the current fixture type is being discontinued. The work is expected in late 2026 or early 2027."],
+["Update","Safety","Entrance visibility","The crepe myrtle on the west side of the entrance has been removed to improve sightlines. FPL plans to relocate the utility pole on the east side, and replacement poles have been delivered."],
+["Reminder","Reminder","Storm-damaged fences","Owners with storm-damaged fences are asked to complete repairs promptly. Replacing individual pickets does not require approval; a new or replacement fence does."],
+["Reminder","Reminder","Leash law","Escambia County requires dogs to be leashed. Please keep pets on a leash and clean up after them. Loose animals may be reported to Escambia County Animal Control at 850-595-0097."]];
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+document.getElementById('newsAll').innerHTML=news.map(n=>`<article class="ncard rise${n[4]?' feature':''}"><span class="tag${n[1]==='Reminder'?' warm':''}">${esc(n[1])} · ${esc(n[0])}</span><h3>${esc(n[2])}</h3><p>${esc(n[3])}</p></article>`).join('');
+const top=document.getElementById('top');
+const solid=()=>top.classList.toggle('solid',scrollY>40);addEventListener('scroll',solid,{passive:true});solid();
+const btn=document.getElementById('menuBtn'),box=document.getElementById('links');
+btn.addEventListener('click',()=>{const o=box.classList.toggle('open');btn.setAttribute('aria-expanded',o);btn.textContent=o?'Close':'Menu';top.classList.add('solid')});
+const links=[...box.querySelectorAll('a')];
+links.forEach(a=>a.addEventListener('click',()=>{box.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.textContent='Menu'}));
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){for(const a of links){a.getAttribute('href')==='#'+e.target.id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')}}},{rootMargin:'-45% 0px -50% 0px'});
+for(const a of links){const t=document.querySelector(a.getAttribute('href'));if(t)io.observe(t)}
+const rv=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target)}},{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rise').forEach(el=>rv.observe(el));
+}
+</script>
+</body>
+</html>
