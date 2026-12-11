@@ -164,6 +164,40 @@ details .body p{margin:0}
 .cta>*{position:relative}
 .cta h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;line-height:1.08;margin:0 0 12px;max-width:20ch}
 .cta p{max-width:60ch;margin:0 0 24px;color:rgba(255,255,255,.88)}
+.cta.signup{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,4vw,48px);align-items:start}
+.signup .intro p{margin-bottom:14px}
+.signup .intro .small{font-size:14px;color:rgba(255,255,255,.72)}
+.sform{background:var(--bg2);color:var(--ink);border-radius:20px;padding:clamp(20px,3vw,30px);box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.sform .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.sform label,.sform legend{display:block;font-weight:700;font-size:14px;margin:0 0 6px}
+.sform .f{margin:0 0 14px;min-width:0}
+.sform .opt{font-weight:500;color:var(--soft)}
+.sform input[type=text],.sform input[type=email],.sform input[type=tel],.sform textarea{width:100%;box-sizing:border-box;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:11px 13px;transition:border-color .15s,box-shadow .15s}
+.sform textarea{min-height:76px;resize:vertical}
+.sform input:focus,.sform textarea:focus{outline:none;border-color:var(--ocean);box-shadow:0 0 0 3px color-mix(in srgb,var(--ocean) 22%,transparent)}
+.sform fieldset{border:0;padding:0;margin:0 0 14px;min-width:0}
+.sform .pills{display:flex;flex-wrap:wrap;gap:8px}
+.sform .pills label{display:inline-flex;align-items:center;gap:8px;margin:0;font-weight:600;font-size:14px;border:1.5px solid var(--line);border-radius:999px;padding:9px 14px;cursor:pointer;background:var(--bg)}
+.sform .pills label:has(input:checked){border-color:var(--ocean);background:var(--chip)}
+.sform .pills input{accent-color:var(--ocean);margin:0}
+.sform details,.sform details[open]{margin:0 0 14px;border:0;border-radius:0;background:none;box-shadow:none}
+.sform summary{display:inline-flex;gap:8px;padding:2px 0;min-height:0;font:700 14px/1.4 "Plus Jakarta Sans",sans-serif;color:var(--ocean)}
+.sform summary::before{content:"+";display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--chip);font-size:16px;line-height:1}
+.sform details[open] summary::before{content:"\2212"}
+.sform details[open] summary{margin-bottom:12px}
+.sform summary::after{display:none}
+@media(max-width:560px){.cta.signup{padding:26px 16px}.sform{padding:20px 16px}}
+.sform .agree{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:14px;line-height:1.45;background:var(--chip);border-radius:12px;padding:12px 14px;margin:0 0 16px}
+.sform .agree input{width:18px;height:18px;margin:2px 0 0;flex:none;accent-color:var(--ocean)}
+.sform .btn.primary{background:var(--navy);color:#fff!important;border:0;cursor:pointer;width:100%;justify-content:center}
+.sform .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.sform .msg{font-size:14px;color:var(--soft);margin:12px 0 0;text-align:center}
+.sform .err{color:#c0392b}
+.sform .done{text-align:center;padding:24px 6px}
+.sform .done h3{font-size:24px;margin:0 0 8px}
+.sform .done p{color:var(--soft);margin:0}
+@media(max-width:860px){.cta.signup{grid-template-columns:1fr}}
+@media(max-width:560px){.sform .row{grid-template-columns:1fr;gap:0}}
 
 footer{background:#06192a;color:#9fb6c8;font-size:14.5px;padding:44px 0}
 footer .f{display:flex;flex-wrap:wrap;gap:18px 40px;justify-content:space-between;align-items:flex-start}
@@ -239,7 +273,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
 <p class="sub">News, community standards, assessments and governing documents for owners and residents, from your volunteer Board of Directors.</p>
 <div class="btns">
 <a class="btn primary" href="#dues">Pay 2027 assessment<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-<a class="btn ghost" href="https://forms.gle/JB3PtDEdxPryzxG87">Sign up for news and events</a></div>
+<a class="btn ghost" href="#notices">Sign up for news and events</a></div>
 </div>
 </section>
 
@@ -329,9 +363,38 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
 </div></section>
 
 <section class="sec" id="notices" style="padding-top:0;margin-top:clamp(56px,8vw,104px)"><div class="wrap">
-<div class="cta rise"><h2>Get neighborhood news by email</h2>
-<p>Sign up to get meeting and assessment notices, event news and newsletters by email instead of by mail. Florida law lets the association email official notices only to owners who agree in writing, so the sign-up form includes that agreement. Your information will not be shared.</p>
-<a class="btn primary" href="https://forms.gle/JB3PtDEdxPryzxG87">Sign up for email updates<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+<div class="cta signup rise">
+<div class="intro"><h2>Get neighborhood news by email</h2>
+<p>Sign up to get meeting and assessment notices, event news and newsletters by email instead of by mail. One sign-up per home is plenty, and you can add a second email for a co-owner.</p>
+<p class="small">Florida law lets the association email official notices only to owners who agree in writing, so the form includes that agreement. Your information goes only to the HOA board and is never shared. Notices about covenant violations still come by mail.</p></div>
+<div class="sform" id="signupBox">
+<form id="signupForm" action="https://docs.google.com/forms/d/e/1FAIpQLSeMvo3RvsNUgD8gMHSZGqKHA1-xlMTs-sFOhnGQNVkPGBvpFg/formResponse" method="POST" target="signupSink">
+<div class="row">
+<div class="f"><label for="su-name">Name(s)</label><input id="su-name" type="text" name="entry.1620509120" autocomplete="name" required></div>
+<div class="f"><label for="su-addr">Address in Cambridge Mills</label><input id="su-addr" type="text" name="entry.544890973" autocomplete="address-line1" placeholder="1234 Sawmill Run" required></div>
+</div>
+<fieldset><legend>Which best describes you?</legend><div class="pills">
+<label><input type="radio" name="entry.732843197" value="Owner, and I live here" required checked>Owner, I live here</label>
+<label><input type="radio" name="entry.732843197" value="Owner, and I rent it out or it is vacant">Owner, I rent it out</label>
+<label><input type="radio" name="entry.732843197" value="Renter or other resident">Renter or resident</label>
+</div></fieldset>
+<div class="row">
+<div class="f"><label for="su-email">Email</label><input id="su-email" type="email" name="entry.134894380" autocomplete="email" required></div>
+<div class="f"><label for="su-email2">Second email <span class="opt">(optional)</span></label><input id="su-email2" type="email" name="entry.534496620"></div>
+</div>
+<details><summary>Add a phone number, mailing address or a note</summary>
+<div class="f"><label for="su-phone">Phone <span class="opt">(optional)</span></label><input id="su-phone" type="tel" name="entry.372789320" autocomplete="tel"></div>
+<div class="f"><label for="su-mail">Mailing address, if different <span class="opt">(optional)</span></label><input id="su-mail" type="text" name="entry.279399649" autocomplete="street-address"></div>
+<div class="f"><label for="su-note">Ideas or questions for the board <span class="opt">(optional)</span></label><textarea id="su-note" name="entry.1077657137"></textarea></div>
+</details>
+<div class="hp" aria-hidden="true"><label for="su-web">Leave this empty</label><input id="su-web" type="text" tabindex="-1" autocomplete="off"></div>
+<label class="agree"><input type="checkbox" name="entry.1939817984" value="I agree to receive Cambridge Mills HOA notices, including meeting notices, by email at the address(es) above. I can stop this at any time by emailing the board." required><span>I agree to receive Cambridge Mills HOA notices, including meeting notices, by email at the address(es) above. I can stop at any time by emailing the board.</span></label>
+<button class="btn primary" type="submit">Sign me up<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+<p class="msg" id="signupMsg" role="status" aria-live="polite"></p>
+</form>
+<iframe name="signupSink" id="signupSink" title="" hidden></iframe>
+</div>
+</div>
 </div></section>
 </main>
 
@@ -362,6 +425,9 @@ const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){fo
 for(const a of links){const t=document.querySelector(a.getAttribute('href'));if(t)io.observe(t)}
 const rv=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target)}},{rootMargin:'0px 0px -8% 0px'});
 document.querySelectorAll('.rise').forEach(el=>rv.observe(el));
+const sf=document.getElementById('signupForm'),sm=document.getElementById('signupMsg'),sink=document.getElementById('signupSink');let sent=false;
+sf.addEventListener('submit',e=>{if(document.getElementById('su-web').value){e.preventDefault();return}sent=true;sm.className='msg';sm.textContent='Sending\u2026';sf.querySelector('button').disabled=true;setTimeout(()=>{if(sent){sent=false;sm.className='msg err';sm.innerHTML='That didn\u2019t go through. Please try again, or email <a href="mailto:cambridgemillsboard@gmail.com">cambridgemillsboard@gmail.com</a>.';sf.querySelector('button').disabled=false}},15000)});
+sink.addEventListener('load',()=>{if(!sent)return;sent=false;document.getElementById('signupBox').innerHTML='<div class="done"><h3>You\u2019re signed up. Thank you!</h3><p>The board has your information. To change it later, email <a href="mailto:cambridgemillsboard@gmail.com">cambridgemillsboard@gmail.com</a>.</p></div>'});
 }
 </script>
 </body>
